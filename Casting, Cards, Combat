@@ -1,0 +1,30 @@
+C.1 Casting a Spell
+  Casting a spell involves moving it from its current zone (usually its owner's hand) to the stack and paying its costs. The process includes announcing the spell, choosing required modes and targets, determining and paying the total cost, and completing the casting process.
+C.2 Card
+  A card is a game object representing a Magic card. Its characteristics can include name, mana cost, color, types, rules text, power and toughness, expansion symbol, and rarity.
+C.3 Card Advantage
+  An informal gameplay term for gaining more usable cards or resources relative to an opponent. Drawing more cards than an opponent is a common way to gain card advantage.
+C.4 Card Types
+  The main card types are artifact, battle, creature, enchantment, instant, land, planeswalker, and sorcery. A card can have multiple card types.
+C.5 Combat
+  Combat is the portion of a turn in which creatures can attack and block. The combat phase consists of beginning of combat, declare attackers, declare blockers, combat damage, and end of combat steps.
+C.6 Combat Damage
+  Combat damage is damage dealt by attacking and blocking creatures during combat damage steps. Creatures normally deal damage equal to their power. First strike and double strike can create an earlier damage step.
+C.7 Combat Damage Step
+  The step in which attacking and blocking creatures deal combat damage. If first strike or double strike applies, there may be two combat damage steps.
+C.8 Control
+  A player controls spells, abilities, and permanents according to the game rules. A permanent's controller is normally the player who put it onto the battlefield, but an effect can change control. Control and ownership are different.
+C.9 Countering a Spell
+  Countering a spell removes it from the stack without allowing it to resolve. A countered spell is normally put into its owner's graveyard, though an effect can specify another destination.
+C.10 Counterspell
+  An informal term for a spell or ability that counters another spell. Counterspells generally affect spells on the stack, though some can target particular kinds of spells or abilities.
+C.11 Counters
+  Counters are markers placed on objects or players. Examples include +1/+1, -1/-1, loyalty, charge, poison, and shield counters. They can modify characteristics or interact with abilities.
+C.12 Creature
+  A creature is a permanent with the creature card type. Creatures can normally attack and block, deal combat damage, and have power and toughness. Creatures are subject to summoning sickness.
+C.13 Creature Types
+  Creature types identify kinds of creatures, such as Human, Dragon, Zombie, Goblin, Elf, Vampire, Wizard, and Warrior. A creature can have multiple creature types.
+C.14 Cycling
+  Cycling is an activated ability that lets a player pay the cycling cost and discard the card to draw a card. Cycling is not casting a spell.
+C.15 Cumulative Upkeep
+  Cumulative upkeep is a triggered ability that increases its cost each time it triggers. When it triggers, its controller adds an age counter to the permanent, then pays the cumulative upkeep cost for each age counter on it. If the cost isn't paid, the permanent is sacrificed.
