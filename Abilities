@@ -1,0 +1,38 @@
+Assume that everything said in this document ends with the words “unless a card or player says otherwise.”
+This document collects the rules-reference entries written so far. Explanations are paraphrased and are not a substitute for the official Magic: The Gathering Comprehensive Rules.
+
+A — Abilities
+A.1 Ability
+  An ability is a characteristic of an object that allows it to affect the game. Abilities can be activated, triggered, or static.
+A.2 Ability Costs
+  The cost of an activated ability must be paid completely before the ability can be activated. Costs can include mana, tapping, sacrificing, discarding, paying life, or removing counters.
+A.3 Ability Resolution
+  An ability on the stack resolves by following its instructions in order. Players cannot normally take actions while an ability is resolving.
+A.4 Ability Sources
+  The source of an ability is the object that generated it. Removing that object does not normally remove an ability already on the stack.
+A.5 Ability Targets
+A target must be legal when an ability is activated or triggered and put onto the stack. If all targets become illegal before resolution, the ability does not resolve.
+A.6 Activated Abilities
+  Activated abilities are deliberately activated by paying a cost. They use the format Cost: Effect. They normally use the stack, except for mana abilities.
+A.7 Alternative Costs
+  An alternative cost is a cost that can be paid instead of an object's normal cost. Only one alternative cost can normally be applied to a spell.
+A.8 Continuous Abilities
+  Static abilities generate continuous effects that remain active while their conditions are met. They do not use the stack.
+A.9 Delayed Triggered Abilities
+  A delayed triggered ability triggers at a later specified time or when a specified event occurs. It can be created by resolving spells or abilities.
+A.10 Intervening If Clauses
+A triggered ability containing an 'if' clause immediately after its trigger condition checks that condition both when it would trigger and when it resolves. If the condition isn't true at either check, the ability doesn't trigger or resolve, respectively.
+A.11 Loyalty Abilities
+  Loyalty abilities are activated abilities of planeswalkers. They normally can only be activated during their controller's main phase, with an empty stack, and only once per turn for each planeswalker.
+A.12 Mana Abilities
+  Mana abilities produce mana, don't target, and don't use the stack. Activated mana abilities resolve immediately.
+A.13 Modal Abilities
+  A modal ability gives its controller a choice between two or more listed options. The chosen mode or modes are selected when the ability is put onto the stack.
+A.14 Static Abilities
+  Static abilities continuously affect the game rather than being activated or triggered. They do not use the stack.
+A.15 Trigger Conditions
+A trigger condition is the event that causes a triggered ability to trigger. If the specified event never occurs, the ability does not trigger.
+A.16 Triggered Abilities
+  Triggered abilities automatically trigger when their specified event occurs. They usually begin with 'When,' 'Whenever,' or 'At' and are put onto the stack the next time a player would receive priority.
+A.17 Triggered Ability Ordering
+  If multiple abilities controlled by the same player trigger at the same time, that player chooses their relative order on the stack. In multiplayer games, active-player/nonactive-player ordering determines the order between different players' triggered abilities.
