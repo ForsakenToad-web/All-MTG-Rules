@@ -1,0 +1,24 @@
+B.1 Battlefield
+  The battlefield is the zone where permanents exist during the game. It is shared by all players. Each player controls their own permanents unless control changes. Tokens can exist there but cease to exist shortly after leaving it.
+B.2 Beginning of Combat Step
+  The first step of the combat phase. Players receive priority, and abilities that trigger at the beginning of combat trigger. Players can act before attackers are declared.
+B.3 Beginning of the Game
+  Before the first turn, players determine who goes first, shuffle, draw their starting hands (normally seven cards), and may take mulligans. The starting player skips their first draw step in a normal two-player game.
+B.4 Beginning Phase
+  The first phase of a turn. It consists of the untap step, upkeep step, and draw step.
+B.5 Blocking
+  Blocking is assigning creatures to defend against attackers. Only untapped creatures can normally be declared as blockers. A creature doesn't tap when blocking and can block despite having summoning sickness.
+B.6 Blocking Restrictions
+  Some effects prevent creatures from blocking certain attackers. For example, flying creatures can normally be blocked only by creatures with flying or reach; menace requires at least two blockers.
+B.7 Blocking Requirements
+  Some effects require creatures to block if able. When declaring blockers, players must satisfy as many requirements as possible without violating restrictions.
+B.8 Blocked Creature
+  An attacking creature becomes blocked when at least one creature is legally declared as its blocker. It remains blocked even if its blockers leave combat, and normally won't deal combat damage to the defending player unless it has trample or another applicable ability.
+B.9 Blocker Order
+  If multiple creatures block one attacker, the attacking player orders those blockers for damage assignment. The attacker must assign lethal damage to earlier blockers before assigning damage to later blockers, subject to the damage-assignment rules.
+B.10 Board Wipes
+  An informal term for spells or abilities that remove many permanents, commonly creatures, from the battlefield. 'Board wipe' is not an official card type or keyword ability.
+B.11 Bounce
+  An informal term for returning a permanent from the battlefield to its owner's hand. Bouncing a permanent does not count as destroying it.
+B.12 Buyback
+  An optional additional cost on certain instant and sorcery spells. If paid and the spell resolves, its owner puts it into their hand instead of their graveyard.
