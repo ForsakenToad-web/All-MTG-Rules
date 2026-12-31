@@ -1,0 +1,75 @@
+D.1 — Damage
+  Damage is an event that causes loss of life, damage to creatures or planeswalkers, or other effects depending on the recipient.
+  Damage dealt to a player normally causes that player to lose that much life.
+  Damage dealt to a creature is marked on it until the cleanup step. Damage equal to or greater than its toughness is normally lethal.
+  Damage dealt to a planeswalker causes that many loyalty counters to be removed.
+  Damage can be prevented, redirected, or modified by replacement and prevention effects.
+  Damage is not the same as loss of life.
+  Damage dealt by a source with lifelink causes its controller to gain that much life.
+  Damage dealt by a source with deathtouch to a creature is normally lethal, regardless of that creature's toughness.
+D.2 — Damage Assignment
+  During the combat damage step, each attacking or blocking creature assigns combat damage equal to its power, subject to applicable rules and effects.
+  When an attacker is blocked by multiple creatures, its controller assigns damage among those blockers in the order established during the declare blockers step.
+  Before assigning damage to a later blocker in that order, the attacker must assign lethal damage to each earlier blocker. Lethal damage accounts for damage already marked and damage assigned by other creatures during the same damage step.
+  For a creature with deathtouch, 1 damage from that source is considered lethal damage for damage-assignment purposes.
+  An attacking creature with trample can assign excess damage to the player or planeswalker it is attacking after assigning lethal damage to its blockers.
+D.3 — Damage Prevention
+  Damage prevention effects stop some or all of the damage that would otherwise be dealt.
+  Prevented damage is not dealt and therefore does not cause damage-related events or consequences.
+  A prevention effect can apply to damage from specified sources, damage to specified recipients, or damage dealt under specified conditions.
+  Prevention effects do not remove damage that has already been dealt.
+D.4 — Damage Redirection
+  A damage-redirection effect is generally a replacement effect that changes the recipient of damage from one player or permanent to another.
+  Redirection does not mean the damage is prevented; the damage is dealt to the new recipient instead.
+  Unless the effect says otherwise, the original source is still the source of the redirected damage.
+D.5 — Damage Replacement Effects
+  Replacement effects modify an event as it happens. A damage-related replacement effect can change how much damage is dealt, who or what receives it, or whether it is dealt at all.
+  If multiple replacement or prevention effects could apply to the same event, the affected player or the controller of the affected object generally chooses the order in which to apply them, following the replacement-effect rules.
+D.6 — Deathtouch
+  Deathtouch is a static ability. Any nonzero amount of damage dealt by a source with deathtouch to a creature is considered lethal damage.
+  Deathtouch applies to combat and noncombat damage.
+  Damage must actually be dealt for deathtouch to apply; prevented damage does not count.
+  Deathtouch does not destroy a creature with indestructible, and it does not cause a player or planeswalker to be destroyed.
+D.7 — Deck
+  A deck is the collection of cards a player uses in a game. The required size and construction restrictions depend on the format.
+  In most Constructed formats, a deck must contain at least 60 cards. In most Limited formats, the minimum is 40 cards.
+  In formats with a four-copy limit, a player's deck and sideboard combined may normally contain no more than four cards with the same English name, except for basic lands and cards whose rules say otherwise.
+  Commander decks normally contain exactly 100 cards, including the commander, and follow singleton and color-identity rules.
+  Format rules, banned lists, restricted lists, and card-specific exceptions can change these requirements.
+D.8 — Deck Construction
+  Deck construction is the process of selecting the cards a player will use before a game.
+  Deck construction rules are determined by the chosen format and can specify minimum or maximum deck size, copy limits, sideboards, banned or restricted cards, and other requirements.
+  In Limited play, a player's deck is built from the cards opened or drafted for that event, subject to that format's rules.
+D.9 — Defender
+  Defender is a keyword ability that means a creature can't attack.
+  A creature with defender can still block normally.
+  An effect that specifically allows a creature to attack can allow it to attack despite defender, as described by that effect.
+D.10 — Delve
+  Delve is a static ability that lets a player exile cards from their graveyard to help pay a spell's generic mana cost.
+  Each card exiled with delve pays for one generic mana.
+  Delve cannot pay for colored mana symbols or other non-generic parts of a cost.
+  Delve is not an alternative cost; it is a way to pay part of the spell's total cost.
+D.11 — Destroy
+  To destroy a permanent is to move it from the battlefield to its owner's graveyard as a result of a destruction effect or a state-based action.
+  A permanent with indestructible can't be destroyed.
+  A regeneration effect can replace a destruction event if a regeneration shield is available.
+  Sacrificing, exiling, and putting a permanent into a graveyard for other reasons are not the same as destroying it.
+D.12 — Discard
+  To discard a card is to move it from its owner's hand to that player's graveyard.
+  Discarding can be caused by a spell, an ability, or a game rule, such as the maximum hand size during cleanup.
+  Discarding is not casting a spell or sacrificing a permanent.
+  If an effect instructs a player to discard multiple cards, the cards are discarded as instructed by that effect.
+D.13 — Double Strike
+  Double strike is a static ability that allows a creature to deal combat damage in both the first-strike combat damage step and the regular combat damage step.
+  A creature with double strike does not attack twice.
+  Double strike affects combat damage, not damage dealt outside combat.
+  D.14 — Draw
+  To draw a card is to take the top card of a player's library and put it into that player's hand.
+  Drawing is different from searching a library or putting a card into a hand without drawing it.
+  If an effect instructs a player to draw multiple cards, each draw happens individually.
+  If a player is instructed to draw a card from an empty library, that player will lose the game the next time state-based actions are checked, unless an effect changes the result.
+D.15 — Draw Step
+  The draw step is the third step of the beginning phase.
+  At the beginning of the draw step, abilities that trigger at that time trigger and are put onto the stack before the turn-based draw.
+  After those abilities have been handled, the active player normally draws one card as a turn-based action.
+  The starting player in a normal two-player game skips the draw step of their first turn  .
