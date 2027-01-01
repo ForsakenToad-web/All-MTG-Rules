@@ -1,0 +1,46 @@
+E.1 — Effects
+  An effect is the result of a spell or ability resolving, or of a static ability applying.
+  Effects can change characteristics, move objects between zones, deal damage, create tokens, modify costs, change control, prevent events, or instruct players to take actions.
+  One-shot effects happen once. Continuous effects last for a stated duration or while the relevant ability applies.
+E.2 — End of Combat Step
+  The end of combat step is the final step of the combat phase.
+  Abilities that trigger at the beginning of the end of combat step trigger at that time.
+  Players receive priority during this step. When it ends, the game proceeds to the postcombat main phase, if applicable.
+E.3 — End Step
+  The end step is the first step of the ending phase.
+  Abilities that trigger at the beginning of the end step trigger at that time and are put onto the stack the next time a player would receive priority.
+  An effect that lasts 'until end of turn' generally continues through the end step and ends during the cleanup step.
+E.4 — Ending Phase
+  The ending phase is the final phase of a turn and consists of the end step followed by the cleanup step.
+  During the cleanup step, the active player discards down to their maximum hand size, damage is removed from creatures, and 'until end of turn' and 'this turn' effects end, subject to rules for abilities that trigger during cleanup.
+E.5 — Enchant
+  Enchant is a keyword ability found on Auras. It defines what an Aura can legally enchant, such as a creature, land, or player.
+  An Aura spell targets what it will enchant while it is being cast, and the target must be legal as the Aura spell resolves.
+  An Aura that is attached to an illegal object or player, or that is not attached to anything, is put into its owner's graveyard as a state-based action.
+E.6 — Enchantment
+  Enchantment is a card type. An enchantment is a permanent while it is on the battlefield.
+  Enchantments can have static, activated, or triggered abilities.
+  An Aura is an enchantment subtype and enters the battlefield attached to an object or player as specified by its enchant ability.
+  Some enchantments have additional card types, such as creature or artifact.
+E.7 — Equipment
+  Equipment is an artifact subtype that can be attached to creatures.
+  Equipment normally enters the battlefield unattached. Its equip ability attaches it to a creature its controller controls, unless the ability says otherwise.
+  An Equipment attached to a creature does not become part of that creature; it remains a separate permanent.
+  If an equipped creature leaves the battlefield or an Equipment becomes unattached, the Equipment remains on the battlefield unless another effect says otherwise.
+  Equip abilities can normally be activated only any time their controller could cast a sorcery, unless an effect says otherwise.
+E.8 — Exile
+  Exile is a game zone. Cards and other objects can be moved there by spells, abilities, or rules.
+  Exiled cards are normally face up unless an effect instructs that they be exiled face down.
+  Exiling a permanent moves it off the battlefield. Exiling is not destroying or sacrificing.
+  Cards in exile are not in a player's hand, library, or graveyard.
+  An effect may allow a player to play or cast a card from exile, subject to the instructions and normal timing rules unless those instructions change them.
+E.9 — Extra Turns
+  An extra turn is a turn created by a spell or ability in addition to the normal turn sequence.
+  An extra turn is normally taken immediately after the current turn, before the turn that would otherwise follow.
+  If multiple extra turns are created, they are taken in the order established by the effects that created them and the turn rules.
+  An extra turn follows the normal turn structure unless an effect modifies it.
+E.10 — Equipment Attachment
+  To attach an Equipment is to move it onto a creature so that it becomes attached to that creature.
+  An Equipment can be attached only to a creature that is legal for it to equip.
+  Attaching an Equipment does not cause it to tap.
+  An Equipment can normally be attached to only one creature at a time. If an effect would attach it to a new creature, it becomes unattached from the old one.
