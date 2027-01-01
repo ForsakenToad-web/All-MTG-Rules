@@ -1,0 +1,49 @@
+F.1 — Fading
+  Fading is a keyword ability. A permanent with fading N enters the battlefield with N fade counters on it.
+  At the beginning of its controller's upkeep, a fade counter is removed from the permanent.
+  If a fade counter can't be removed when the fading ability instructs its controller to remove one, the permanent is sacrificed.
+F.2 — Fight
+  When two creatures fight, each deals damage equal to its power to the other creature.
+  Fighting is not combat, and damage dealt while fighting is not combat damage.
+  First strike and double strike do not affect damage dealt while fighting.
+  Abilities such as deathtouch and lifelink can apply to damage dealt while fighting.
+F.3 — First Strike
+  First strike is a static ability that changes when a creature deals combat damage.
+  Creatures with first strike deal combat damage in the first combat damage step.
+  Creatures with double strike also deal damage in the first combat damage step.
+  If a creature with first strike destroys a creature blocking it during the first combat damage step, the destroyed creature won't be on the battlefield to deal damage in the regular combat damage step.
+  First strike does not affect noncombat damage.
+F.4 — Flash
+  Flash is a static ability that allows a player to cast a card any time they could cast an instant.
+  Flash does not change a spell's mana cost.
+  Flash does not by itself determine whether a permanent enters tapped or untapped.
+  Flash does not override other casting restrictions unless its effect specifically says so.
+F.5 — Flashback
+  Flashback is a static ability that allows a player to cast an instant or sorcery card from their graveyard by paying its flashback cost rather than its mana cost.
+  The card is cast from the graveyard, and normal timing restrictions apply unless the card or another effect changes them.
+  If a spell cast using flashback would leave the stack, it is exiled instead of being put anywhere else.
+F.6 — Flying
+  Flying is an evasion ability. A creature with flying can normally be blocked only by creatures with flying or reach.
+  A creature with flying can block creatures without flying.
+  Flying does not allow a creature to attack a player without being blocked; the defending player can still declare a legal blocker.
+F.7 — Foretell
+  Foretell is a keyword ability that allows a player, during that player's turn, to pay the foretell cost and exile a card with foretell from their hand face down.
+  A player can normally foretell a card only once during a turn.
+  A foretold card remains in exile face down. Its owner may look at it.
+  During a later turn, its owner may cast it from exile by paying its foretell cost, following the card's timing restrictions.
+F.8 — Free Spells
+  'Free spell' is an informal term for a spell cast without paying its mana cost or with its cost reduced to zero.
+  A spell cast without paying its mana cost is still cast and can be countered.
+  Additional costs must still be paid unless the effect specifically says they are waived.
+  Other restrictions on when or from where the spell can be cast still apply unless the effect changes them.
+F.9 — Fuse
+  Fuse is a keyword ability found on certain split cards.
+  A player may cast one half of a split card from a zone from which that half can be cast.
+  If a split card with fuse is cast from its owner's hand, its controller may choose to cast both halves fused together.
+  When cast fused, the two halves are treated as one spell on the stack, and the caster pays the combined costs of both halves.
+  Fuse does not allow a player to cast both halves from a zone other than the hand.
+F.10 — Vanishing
+  Vanishing is a keyword ability that uses time counters. A permanent with vanishing N enters the battlefield with N time counters on it.
+  At the beginning of its controller's upkeep, a time counter is removed from the permanent.
+  When the last time counter is removed, or when the permanent has no time counters and the appropriate vanishing ability triggers, its controller sacrifices it.
+  Vanishing is different from fading: vanishing uses time counters and has a separate triggered ability that causes the permanent to be sacrificed when its last time counter is removed.
