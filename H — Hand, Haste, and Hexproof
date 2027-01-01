@@ -1,0 +1,28 @@
+H.1 — Hand
+  A hand is a zone that contains cards a player has drawn but not played or otherwise moved to another zone.
+  Each player has their own hand. A player's hand is normally hidden from other players, although its owner may look at it.
+  A player has no maximum hand size by default during most of the turn, but during the cleanup step that player normally discards down to seven cards.
+  Effects can change a player's maximum hand size or allow that player to keep any number of cards.
+H.2 — Haste
+  Haste is a static ability that allows a creature to ignore the usual restriction on attacking and activating abilities with the tap or untap symbol.
+  A creature with haste can attack even if it has not been under its controller's control continuously since the beginning of that player's most recent turn.
+  Haste also allows a creature to activate its own abilities with the tap or untap symbol even if it would otherwise have summoning sickness.
+  Haste does not allow a creature to ignore other restrictions on attacking or activating abilities.
+H.3 — Hexproof
+  Hexproof is a static ability that generally prevents a permanent or player with hexproof from being the target of spells or abilities controlled by an opponent of that permanent's or player's controller.
+  Hexproof does not stop a spell or ability controlled by the object or player's controller from targeting it.
+  Hexproof does not protect against effects that do not target, such as an effect that says 'each creature' or 'all creatures'.
+  Hexproof is different from shroud, which prevents targeting by all players.
+H.4 — Hidden Information
+  Hidden information is information about the game that one or more players are not entitled to see.
+  A player's hand and face-down cards in certain zones are commonly hidden information.
+  Players must not reveal hidden information unless a rule or effect instructs them to do so.
+  Information that is public, such as a player's life total or the face-up contents of a graveyard, is not hidden information.
+H.5 — Historic
+  Historic is an ability word that groups cards with certain characteristics; it has no rules meaning by itself.
+  An object is historic if it is an artifact, a Saga, or a legendary card.
+  Rules text that refers to a historic spell or permanent uses this defined group of objects.
+H.6 — Horsemanship
+  Horsemanship is an evasion ability. A creature with horsemanship can normally be blocked only by creatures with horsemanship.
+  A creature with horsemanship can block creatures without horsemanship.
+  Horsemanship is separate from flying; flying alone does not allow a creature to block a creature with horsemanship
