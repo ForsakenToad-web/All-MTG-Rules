@@ -1,0 +1,46 @@
+I.1 — Illegal Target
+  A target is illegal if it does not satisfy the targeting requirements of the spell or ability when the spell or ability would resolve.
+  If all targets of a spell or ability are illegal when it would resolve, that spell or ability does not resolve. It is removed from the stack; an instant or sorcery spell is normally put into its owner's graveyard.
+  If at least one target remains legal, the spell or ability resolves and affects the legal targets as much as possible.
+  A target can become illegal because it leaves the required zone, changes characteristics, gains protection, or otherwise no longer satisfies the targeting requirements.
+I.2 — Imprint
+  Imprint is an ability word used on older cards and has no rules meaning by itself.
+  An ability that uses the word imprint has the meaning stated in its rules text. Such abilities commonly refer to cards exiled by that permanent.
+  Any linked abilities or references to the exiled card are governed by the specific wording of the card and the rules for linked abilities.
+I.3 — Indestructible
+  Indestructible is a static ability that means an object cannot be destroyed.
+  A permanent with indestructible is not destroyed by lethal damage or by effects that use the word 'destroy'.
+  Indestructible does not prevent a permanent from being sacrificed, exiled, returned to its owner's hand, or put into its owner's graveyard by other means.
+  Indestructible does not prevent a creature's toughness from being reduced to 0 or less; such a creature is put into its owner's graveyard as a state-based action.
+I.4 — Infect
+  Infect is a static ability that changes the result of damage dealt by a source with infect.
+  Damage dealt to a player by a source with infect is dealt in the form of poison counters rather than causing that player to lose life.
+  Damage dealt to a creature by a source with infect is dealt in the form of that many -1/-1 counters rather than being marked as damage.
+  Infect applies to any damage dealt by the source, not only combat damage.
+  Infect does not prevent damage; it changes how the damage affects its recipient.
+I.5 — Initiative
+  The initiative is a designation a player can have in certain games. A player takes the initiative when an effect instructs them to do so or when they deal combat damage to the player who currently has it, as applicable under the rules.
+  A player who has the initiative ventures into the Undercity when they take the initiative and at the beginning of their upkeep.
+  If no player has the initiative, the initiative can be taken by a player through an appropriate game action or effect.
+  The initiative is distinct from the monarch, though a game can use both designations.
+I.6 — Instant
+  Instant is a card type. An instant is a nonpermanent spell that can normally be cast whenever its controller has priority.
+  After an instant resolves, it is put into its owner's graveyard unless an effect moves it elsewhere.
+  An instant can be cast during another player's turn, during combat, or in response to another spell or ability, provided its controller has priority and no restriction prevents the cast.
+  Some instants have additional timing or casting restrictions.
+I.7 — Intervening If Clause
+  An intervening-if clause is an 'if' condition placed immediately after a triggered ability's trigger condition.
+  The condition is checked both when the ability would trigger and when it would resolve.
+  If the condition is not true when the event occurs, the ability does not trigger. If it is not true when the ability resolves, the ability does not resolve.
+I.8 — Investigate
+  To investigate is to create a Clue token. A Clue is an artifact token with an ability that can be activated by paying {2} and sacrificing it to draw a card.
+  Creating a Clue token is not the same as drawing a card.
+  A Clue token can be sacrificed for its ability even if it was created by a different effect, provided it remains on the battlefield and its controller can pay the cost.
+I.9 — Island
+  Island is one of the five basic land types. A land with the Island subtype has the intrinsic ability '{T}: Add {U}.'
+  A land can have the Island subtype without being a basic land, and a land can have multiple basic land types.
+  An effect that grants a land the Island subtype also gives it the corresponding intrinsic mana ability and removes its previous land types unless the effect says otherwise.
+I.10 — Islandwalk
+  Islandwalk is an evasion ability. A creature with islandwalk can't be blocked as long as the defending player controls an Island.
+  Islandwalk does not mean the creature has flying, and it does not affect whether the creature can block.
+  If the defending player controls no Islands, islandwalk provides no restriction on blocking.
